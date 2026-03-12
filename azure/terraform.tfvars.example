@@ -1,0 +1,19 @@
+# Copy this file to terraform.tfvars and fill in your values.
+# NEVER commit terraform.tfvars to version control if it contains secrets.
+
+project_name = "multi-cloud-baseline"
+environment  = "dev"
+location     = "East US"
+
+vnet_address_space    = ["10.1.0.0/16"]
+public_subnet_prefix  = "10.1.1.0/24"
+private_subnet_prefix = "10.1.10.0/24"
+
+vm_sku              = "Standard_B1s"
+vm_admin_username   = "azureadmin"
+vm_admin_password   = "CHANGE_ME_use_key_vault_in_prod"
+vmss_instance_count = 2
+
+db_admin_login    = "sqladmin"
+db_admin_password = "CHANGE_ME_use_key_vault_in_prod"
+db_sku_name       = "Basic"
